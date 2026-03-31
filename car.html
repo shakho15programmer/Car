@@ -1,0 +1,55 @@
+<!doctype html>
+<html>
+  <head>
+    <title>shakhawan's company</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/head.css" />
+    <link rel="stylesheet" href="css/grid.css" />
+  </head>
+  <body>
+    <div class="header">
+      <div class="left">
+        <div class="money">
+          bank account money: <samp id="MyCash" class="cash"></samp>$
+        </div>
+        <button id="Get_Money">Work!👨‍💻</button>
+        <button class="View" id="My_Garage">my garage!🚗</button>
+        <button class="View" id="Back_To_Shop" style="display: none">
+          ← Back to Shop
+        </button>
+      </div>
+
+      <div class="nawarast">
+        <input class="searchbar" type="search" placeholder="Search" />
+        <button class="search">
+          <img class="searchimg" src="icons/search.svg" />
+        </button>
+        <button class="voice">
+          <img class="voimg" src="icons/voice-search-icon.svg" />
+        </button>
+      </div>
+
+      <div class="right">
+        <div class="account">
+          <u>sign in/log in</u>
+        </div>
+
+        <div class="pic">
+          <img
+            class="profile"
+            src="icons/blank-profile-picture-973460_640.png"
+          />
+        </div>
+      </div>
+    </div>
+
+    <div id="garageView" style="display: none">
+      <div id="garage_grid" class="cargrid"></div>
+    </div>
+    <div id="shopView">
+      <div id="shopGrid" class="cargrid"></div>
+    </div>
+
+    <script src="car.js"></script>
+  </body>
+</html>

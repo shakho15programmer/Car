@@ -1,0 +1,109 @@
+.cargrid{
+    margin: 80px 20px 20px 20px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    column-gap: 20px;
+    row-gap: 30px;
+    justify-content: center;
+}
+
+@media (min-width: 1000px) {
+    .cargrid {
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+    }
+}
+
+@media (min-width: 751px) and (max-width: 999px) {
+    .cargrid{
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+
+@media (max-width: 750px) {
+    .cargrid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .cargrid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.carpic{
+    width: 100%;
+    height: 200px;
+    display: block;
+    max-width: 288px;
+    margin: 0 auto;
+}
+
+.carinfo{
+    display: flex;
+    flex-direction: column;
+    text-align: center; /* *** Added: Centers the text within carinfo */
+}
+
+.car-buttons{
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+    justify-content: center;
+}
+
+.button1{
+    display: block;
+    margin: 0;
+}
+
+.button2{
+    display: block;
+    margin: 0;
+}
+
+.carname{
+    margin-top: 5px;
+    margin-bottom: 5px;
+    font-family: Arial;
+}
+
+.carpower{
+    margin-bottom: 5px;
+    font-family: Arial;
+}
+
+.carmoney{
+    margin-bottom: 5px;
+    font-family: Arial;
+}
+
+.buy{
+    cursor: pointer;
+    border: none;
+    background-color: rgb(0, 210, 0);
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 18px;
+    padding-right: 20px;
+    border-radius: 3px;
+}
+
+.buy:hover, .rent:hover{
+    opacity: 0.7;
+}
+
+.buy:active, .rent:active{
+    opacity: 0.5;
+}
+
+.rent{
+    cursor: pointer;
+    border: none;
+    background-color: red;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 15px;
+    padding-right: 15px;
+    border-radius: 3px;
+}
